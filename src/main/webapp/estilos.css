@@ -1,0 +1,44 @@
+
+
+@media screen and (max-width: 599px) { 
+	
+header, footer {
+        display: none; /* Oculta el encabezado y el pie */
+    }
+}
+/* a) Todo el documento: margin: 0; padding: 0; */
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* b) Cuerpo: font: 16px Georgia, serif; */
+body {
+    font: 16px Georgia, serif;
+}
+
+/* c) Cabecera, barra de navegación y sección de contenido: */
+
+header, nav, section {
+    background: #eee;
+    border: 1px solid #999;
+    padding: 1%;
+    margin-bottom: 1px;
+    color: black;
+}
+
+/* d) Pie de página: background: #eee; text-align: center; */
+footer {
+    background: #eee;
+    text-align: center;
+}
+
+/* e) Cada entrada de la cabecera de navegación: margin: 0px 10px 0px 0px; */
+/* Nota: (enlaces) elementos <a> dentro del <nav>.
+         Usaremos <a> por ser lo más común. */
+         
+nav a {
+    margin: 0px 10px 0px 0px; 
+    /* El margen se aplica en orden: Arriba (0px), Derecha (10px), Abajo (0px), Izquierda (0px) */
+}
+

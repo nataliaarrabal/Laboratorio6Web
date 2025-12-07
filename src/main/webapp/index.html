@@ -1,31 +1,54 @@
 <!DOCTYPE html>
 <html>
 <head>
-<meta charset="ISO-8859-1">
-<title>Mi primera Web</title>
+    <meta charset="ISO-8859-1">
+    <title>Mi primera Web</title>
+    <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
-	<table>
-		<tr>
-			<td>
-			<img src="logo.png"/>
-			</td>
-		
-		<td>
-			<h1> Gestion Hospitalaria</h1>
-		</td>
-		</tr>
-	 </table>
-	 
-
-	
-	<a href="index.html">Inicio</a>
-	<a href="alta.html">Alta</a>
-	<a href="baja.html">Baja</a>
-	<a href="consulta.html">Consulta</a>
-	
-	<h1> Inicio </h1>
-	
+    
+    <header>
+        <table>
+            <tr>
+                <td>
+                    <img src="logo.png"/>
+                </td>
+            
+                <td>
+                    <h1> Gestion Hospitalaria</h1>
+                </td>
+            </tr>
+        </table>
+    </header> 
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="alta.html">Alta</a>
+        <a href="baja.html">Baja</a>
+        <a href="consulta.html">Consulta</a>
+    </nav>
+    <section>
+        <h1> Inicio </h1>
+        <table>
+            <tr>
+                <td>
+                    Esta es una descripcion de la pagina. <br/> No se que mas poner.
+                </td>
+            
+                <td>
+                    <aside>
+                        <img src="imagen1.png"
+                         onmouseout = "this.src='imagen1.png'" 
+                         onmouseover = "this.src='imagen2.png'" 
+                         onclick = "this.src='imagen3.png'"/>
+                    </aside>
+                </td>
+            </tr>
+        </table>
+    </section>
+    <footer>
+        Natalia Arrabal. Enviar email a nataliaaarrabal@mail.com
+    </footer>
+    
 
 </body>
 </html>

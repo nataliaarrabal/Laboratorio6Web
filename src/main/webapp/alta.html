@@ -2,9 +2,61 @@
 <html>
 <head>
 <meta charset="ISO-8859-1">
-<title>Insert title here</title>
+<title>Alta pacientes</title>
+<link rel="stylesheet" href="estilos.css">
 </head>
 <body>
+	<header>
+        <h1>Gestion Hospitalaria</h1>
+    </header> 
+
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="alta.html">Alta</a>
+        <a href="baja.html">Baja</a>
+        <a href="consulta.html">Consulta</a>
+    </nav>
+    
+    <section>
+        <h2>Alta</h2>
+        
+        <form id="formularioAlta" action="alta" method="POST" >
+            
+            <label for="nombre">Nombre:</label>
+            <input type="text" id="nombre" name="nombre" required> <br/>
+            
+            <label for="apellidos">Apellidos:</label>
+            <input type="text" id="apellidos" name="apellidos" required><br/>
+            
+            <label for="dni">DNI:</label>
+            <input type="text" id="dni" name="dni" required><br/>
+       
+            
+            <button type="submit">Dar de Alta</button>
+            
+            <p id="mensajeError" style="color: red; margin-top: 10px;"></p>
+        </form>
+    </section>
+    
+    <footer>
+        </footer>
+
+    <script>
+        function validar() { 
+			var numero, letra, letras, formato;
+			 letras = 'TRWAGMYFPDXBNJZSQVHLCKET';
+			  formato = /^\d{8}[a-zA-Z]$/; 
+			  dni = document.forms["formulario"]["dni"].value; 
+			  if(formato.test(dni)){ numero = dni.substr(0, dni.length-1); 
+			  letra = dni.substr(dni.length-1, 1); numero = numero % 23; 
+			  letras=letras.substring(numero, numero+1); if (letras!=letra) { alert("Letra errónea");
+			   return false; 
+			   } else return true; 
+			   } else{ alert("Formato erróneo");
+			    return false; } }
+    </script>
+</body>
+</html>
 
 </body>
 </html>
